@@ -39,7 +39,7 @@ const sale = price.map(item => item *0.9)
 console.log(sale)
 const simplePurchases = purchases.map(item => `${item.title} - ${item.price} евро`)
 console.log(simplePurchases)
-*/
+
 
 const more50 = purchases
     .filter(item => item.price > 50)
@@ -53,3 +53,11 @@ const notfood =purchases
     .filter(item => item.category !== "еда")
     .map(item => `${item.title.toUpperCase()}: ${item.price} евро`)
 console.log(notfood)
+*/
+
+const summa = purchases.reduce((acc, item)=> acc+ item.price, 0)
+console.log(summa)
+const clothes = purchases
+    .filter(item => item.category === "одежда")
+    .reduce((acc, item)=> acc + item.price, 0)
+console.log(clothes)
