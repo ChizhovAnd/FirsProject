@@ -10,7 +10,7 @@ function update(mass) {
         list.innerHTML += `<li>${mass[i].task}<button onclick="deleteTask(${mass[i].id})">Удалить</button></li>`
     }
 }
-function deliteTask(id) {
+function deleteTask(id) {
     massive = massive.filter(task => task.id !== id)
     update(massive)
 }
