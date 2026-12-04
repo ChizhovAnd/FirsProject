@@ -21,7 +21,7 @@ const kol = purchases.filter(item => item.price > 50).length
 console.log(kol)
 const notclothes = purchases.filter(item => item.category !== "одежда")
 console.log(notclothes)
-*/
+
 const inc = purchases.filter(item => item.title.toLowerCase().includes("к"))
 console.log(inc)
 const doble = numbers.filter(item => item%2==0)
@@ -33,3 +33,11 @@ function cheaperThan(sum) {
 }
 console.log(cheaperThan(100))
 console.log(cheaperThan(5))
+*/
+
+const price = purchases.map(item => item.price)
+console.log(price)
+const sale = price.map(item => item *0.9)
+console.log(sale)
+const simplePurchases = purchases.map(item => `${item.title} - ${item.price}`)
+console.log(simplePurchases)
