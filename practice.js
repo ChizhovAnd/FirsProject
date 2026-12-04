@@ -13,3 +13,10 @@ const food = purchases.filter(item => item.category === "еда")
 console.log(food)
 const clothes100 = purchases.filter(item => (item.price > 100) && (item.category === "одежда"))
 console.log(clothes100)
+
+const or = purchases.filter(item => item.category === "еда" || item.category === "развлечения")
+console.log(or)
+const kol = purchases.filter(item => item.price > 50).length
+console.log(kol)
+const notclothes = purchases.filter(item => item.category !== "одежда")
+console.log(notclothes)
