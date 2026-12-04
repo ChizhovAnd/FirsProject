@@ -22,7 +22,7 @@ console.log(kol)
 const notclothes = purchases.filter(item => item.category !== "одежда")
 console.log(notclothes)
 */
-const inc = purchases.filter(item => item.title.includes("к"))
+const inc = purchases.filter(item => item.title.toLowerCase().includes("к"))
 console.log(inc)
 const doble = numbers.filter(item => item%2==0)
 console.log(doble)
