@@ -1,0 +1,15 @@
+#list {
+    padding: 8px, 12px;
+    background-color: brown;
+    
+}
+body {
+    background-color: bisque;
+    min-height: 100vh;
+}
+.block {
+    background-color: aliceblue;
+    max-width: 500px;
+    text-align: center;
+    
+}
