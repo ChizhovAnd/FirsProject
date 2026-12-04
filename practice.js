@@ -5,7 +5,8 @@ const purchases = [
     { title: "Куртка", price: 120, category: "одежда" },
     { title: "Билет в кино", price: 9, category: "развлечения" },
 ]
-
+const numbers = [3, 8, 12, 5, 7, 20, 1]
+/* 
 console.log(purchases)
 const cheap = purchases.filter(item => item.price < 10)
 console.log(cheap)
@@ -20,3 +21,15 @@ const kol = purchases.filter(item => item.price > 50).length
 console.log(kol)
 const notclothes = purchases.filter(item => item.category !== "одежда")
 console.log(notclothes)
+*/
+const inc = purchases.filter(item => item.title.includes("к"))
+console.log(inc)
+const doble = numbers.filter(item => item%2==0)
+console.log(doble)
+
+function cheaperThan(sum) {
+    let filtered = purchases.filter(item => item.price < sum)
+    return filtered
+}
+console.log(cheaperThan(100))
+console.log(cheaperThan(5))
