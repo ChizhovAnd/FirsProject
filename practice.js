@@ -61,3 +61,14 @@ const clothes = purchases
     .filter(item => item.category === "одежда")
     .reduce((acc, item)=> acc + item.price, 0)
 console.log(clothes)
+
+function findMax(mass) {
+    let max = mass[0].price
+    for (let i = 1; i < mass.length; i++) {
+        if (mass[i].price > max) {
+            max = mass[i].price
+        }
+    }
+    return max
+}
+console.log(findMax(purchases));
