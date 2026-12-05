@@ -53,7 +53,7 @@ const notfood =purchases
     .filter(item => item.category !== "еда")
     .map(item => `${item.title.toUpperCase()}: ${item.price} евро`)
 console.log(notfood)
-*/
+
 
 const summa = purchases.reduce((acc, item)=> acc+ item.price, 0)
 console.log(summa)
@@ -80,4 +80,27 @@ const findM = purchases.reduce((acc, item) => {
     return acc
 }, 0)
 console.log(findM)
+*/
 
+const products = [
+    { name: "Ноутбук", price: 900, stock: 3 },
+    { name: "Мышь", price: 25, stock: 40 },
+    { name: "Клавиатура", price: 60, stock: 0 },
+    { name: "Монитор", price: 250, stock: 7 },
+    { name: "Наушники", price: 80, stock: 0 },
+]
+
+const onstock = products.filter(item => item.stock > 0);
+console.log(onstock);
+const less100 = products.filter(item => (item.price > 100) && (item.stock > 0));
+console.log(less100);
+
+const title = products.map(item => item.name);
+console.log(title);
+const string = products.map(item => `${item.name}: ${item.price} евро`);
+console.log(string);
+
+const instock = products.reduce((acc, item) => acc + item.stock, 0);
+console.log(instock);
+const fullprice = products.reduce((acc, item) => acc + item.price * item.stock, 0);
+console.log(fullprice);
