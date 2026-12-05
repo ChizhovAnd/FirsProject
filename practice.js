@@ -92,7 +92,7 @@ const products = [
 
 const onstock = products.filter(item => item.stock > 0);
 console.log(onstock);
-const less100 = products.filter(item => (item.price > 100) && (item.stock > 0));
+const less100 = products.filter(item => (item.price < 100) && (item.stock > 10));
 console.log(less100);
 
 const title = products.map(item => item.name);
