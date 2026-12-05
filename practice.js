@@ -80,3 +80,4 @@ const findM = purchases.reduce((acc, item) => {
     return acc
 }, 0)
 console.log(findM)
+
