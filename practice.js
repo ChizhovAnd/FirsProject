@@ -72,3 +72,11 @@ function findMax(mass) {
     return max
 }
 console.log(findMax(purchases));
+
+const findM = purchases.reduce((acc, item) => {
+    if (item.price > acc) {
+        return item.price
+    }
+    return acc
+}, 0)
+console.log(findM)
