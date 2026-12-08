@@ -6,8 +6,8 @@ const purchases = [
     { title: "Билет в кино", price: 9, category: "развлечения" },
 ]
 
-const coffe = purchases.find(item => item.title === "Хлеб");
-console.log(coffe)
+const bread = purchases.find(item => item.title === "Кофе");
+console.log(bread)
 const party = purchases.some(item => item.category === "развлечения");
 console.log(party)
 const less200 = purchases.every(item => item.price < 200);
