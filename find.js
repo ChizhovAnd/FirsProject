@@ -6,9 +6,14 @@ const purchases = [
     { title: "Билет в кино", price: 9, category: "развлечения" },
 ]
 
-const bread = purchases.find(item => item.title === "Кофе");
-console.log(bread)
+const coffe = purchases.find(item => item.title === "Кофе");
+console.log(coffe)
 const party = purchases.some(item => item.category === "развлечения");
 console.log(party)
 const less200 = purchases.every(item => item.price < 200);
 console.log(less200)
+
+const newpurchases = purchases
+console.log(newpurchases.sort((a, b) => a.price - b.price))
+console.log(newpurchases.sort((a, b) => b.price - a.price))
+console.log(purchases)
