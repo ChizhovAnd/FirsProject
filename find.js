@@ -23,6 +23,16 @@ console.log(newpurchases.sort((a, b) => a.title.localeCompare(b.title))) */
 
 const more5 = purchases
     .filter(item => item.price > 5)
+    .sort((a,b) => a.price - b.price)
     .map(item => item.title)
-    .sort((a,b) => a.localeCompare(b))
 console.log(more5)
+const top3 = [...purchases]
+    .sort((a,b) => b.price - a.price)
+    .splice(0,3)
+    .map(item => item.title)
+console.log(top3)
+const str = purchases
+    .filter(item => item.category === "еда")
+    .sort((a,b) => a.title.localeCompare(b.title))
+    .map(item => (`${item.title}: ${item.price} euro`))
+console.log(str)
