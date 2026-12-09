@@ -16,4 +16,4 @@ console.log(less200)
 const newpurchases = [...purchases]
 console.log(newpurchases.sort((a, b) => a.price - b.price))
 console.log(newpurchases.sort((a, b) => b.price - a.price))
-console.log(purchases)
+console.log(newpurchases.sort((a, b) => a.title.localeCompare(b.title)))
