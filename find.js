@@ -24,4 +24,5 @@ console.log(newpurchases.sort((a, b) => a.title.localeCompare(b.title))) */
 const more5 = purchases
     .filter(item => item.price > 5)
     .map(item => item.title)
+    .sort((a,b) => a.localeCompare(b))
 console.log(more5)
