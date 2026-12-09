@@ -8,4 +8,4 @@ const {name, sets, reps} = workout
 
 console.log(`${name}: ${sets} x ${reps}`)
 
-const { muscle.main , muscle.extra[1]} = workout
+const { main , extra[1] } = workout
