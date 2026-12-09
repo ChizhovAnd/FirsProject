@@ -6,4 +6,6 @@ const workout = {
 }
 const {name, sets, reps} = workout
 
-console.log(workouts.map(({name, sets, reps}) => `${name}: ${sets} x ${reps}`))
+console.log(`${name}: ${sets} x ${reps}`)
+
+const { muscle.main , muscle.extra[1]} = workout
